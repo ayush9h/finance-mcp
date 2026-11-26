@@ -1,4 +1,7 @@
 <p align="center">
+  <a href="https://stats.uptimerobot.com/mhDXyanX0Q?utm_source=status_badge&utm_medium=referral" target="_blank" rel="noopener"><img src="https://badge.uptimerobot.com/psp/de9b9e753e3c53c1981dd2fe9ab25828.svg?style=logo&theme=light" alt="ayuar-project"></a>
+</p>
+<p align="center">
   <img
     src="https://github.com/user-attachments/assets/1989124b-e891-4bd7-a9d8-95d1f7bfd3e0"
     alt="Finance MCP Banner"
